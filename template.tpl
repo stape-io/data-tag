@@ -2440,6 +2440,10 @@ setup: |-
 
 ___NOTES___
 
+2026-12-16 - Change Notes:
+  - Add Nextdoor's `_ndclid` and `ndclid` cookies to the common cookie object and read permissions.
+  - Add Nextdoor Conversion API link to the Common Cookie help text
+
 2026-11-16 - Change Notes:
   - Add Reddit's `_rdt_uuid`, `_rdt_cid`, `_rdt_ph` and `_rdt_em` cookies to the common cookie object and read permissions.
   - Add Reddit Conversion API link to the Common Cookie help text
