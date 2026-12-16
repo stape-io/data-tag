@@ -1,6 +1,8 @@
 homepage: 'https://stape.io/'
 documentation: 'https://github.com/stape-io/data-tag'
 versions:
+  - sha: 266874808fa68d676bd97f37d78a247014f9c620
+    changeNotes: Added Nextdoor cookies to Common Cookie object.
   - sha: 03f9efa37c3a4d3de5ebec4c4d45518dfda4651c
     changeNotes: Added Reddit cookies to common cookie object.
   - sha: c75687d9af9cf72cebfab385743571f80254238d
