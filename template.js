@@ -497,7 +497,10 @@ function addCommonCookie(eventData) {
     '_rdt_uuid',
     '_rdt_cid',
     '_rdt_ph',
-    '_rdt_em'
+    '_rdt_em',
+    // Nextdoor cookies
+    '_ndclid',
+    'ndclid'
   ];
 
   let commonCookie = null;

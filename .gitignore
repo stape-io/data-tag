@@ -4,3 +4,4 @@ dtag.js
 node_modules/
 npm-debug.log
 jsconfig.json
+.claude
