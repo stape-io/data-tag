@@ -488,6 +488,8 @@ function addCommonCookie(eventData) {
     '_gcl_gb',
     'FPGCLDC',
     '_gcl_dc',
+    '_ga',
+    'FPIDP', // Copy of FPID exposed by Data Client
     // Linkedin cookie
     'li_fat_id',
     // OpenAI cookies
