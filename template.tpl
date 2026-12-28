@@ -1252,6 +1252,8 @@ function addCommonCookie(eventData) {
     '_gcl_gb',
     'FPGCLDC',
     '_gcl_dc',
+    '_ga',
+    'FPIDP', // Copy of FPID exposed by Data Client
     // Linkedin cookie
     'li_fat_id',
     // OpenAI cookies
@@ -2003,6 +2005,14 @@ ___WEB_PERMISSIONS___
               },
               {
                 "type": 1,
+                "string": "_ga"
+              },
+              {
+                "type": 1,
+                "string": "FPIDP"
+              },
+              {
+                "type": 1,
                 "string": "li_fat_id"
               },
               {
@@ -2439,6 +2449,9 @@ setup: |-
 
 
 ___NOTES___
+
+2026-12-28 - Change Notes:
+  - Add Google Analytics `_ga` cookie and `FPIDP` cookie (browser-readable copy of the HttpOnly `FPID` cookie, exposed by Data Client when "Expose GA4 FPID Cookie" is enabled) to the common cookie object and read permissions.
 
 2026-12-16 - Change Notes:
   - Add Nextdoor's `_ndclid` and `ndclid` cookies to the common cookie object and read permissions.
